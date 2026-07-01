@@ -1,0 +1,1250 @@
+canonical_identifier: bkk:krp/KR6c0004/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0004/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 摩訶般若波羅蜜經
+  identifiers:
+    krp: KR6c0004
+    cbeta: T08n0223
+    cbeta_old_id: T08n0223
+    authorityid: CA0002271
+    json_key: T0223
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0223.xml
+    old_id: T08n0223
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0004_000-T.yaml, hash: 'sha256:49d6cac521e7f05962f3885f34758287f2cb26ed35e37193124efc40da0748b0'}
+  - {seq: 1, filename: KR6c0004_001-T.yaml, hash: 'sha256:61d70480a35899f2cc269d514b8a09d235568852303f87d5ac7d36d553cd5d4c'}
+  - {seq: 2, filename: KR6c0004_002-T.yaml, hash: 'sha256:1aea0f1b6fd771d5ec3acb9c1aea810a6468ac0e6f91ce804099293c05ffed6f'}
+  - {seq: 3, filename: KR6c0004_003-T.yaml, hash: 'sha256:3ab44dcb8c351b58c5863c9a928df60a050a584c3d876535a8ae595b512ae9ab'}
+  - {seq: 4, filename: KR6c0004_004-T.yaml, hash: 'sha256:d3234dca83fb4bc97de10692e6e9afee4258f08bcf7ab47d635c3cb5fc04deb0'}
+  - {seq: 5, filename: KR6c0004_005-T.yaml, hash: 'sha256:25386289e369ce177555e3595cd0b7805969e045ac175db9116a23bcc10d68d4'}
+  - {seq: 6, filename: KR6c0004_006-T.yaml, hash: 'sha256:8576236dd95f75f5aee68bfbab63fa2578a4bbe75537c0d3b4672b018b0e6ce1'}
+  - {seq: 7, filename: KR6c0004_007-T.yaml, hash: 'sha256:91cec378cde33fa88aec94ea94e2d9520254983342fdaa2eff04021d92b2ae32'}
+  - {seq: 8, filename: KR6c0004_008-T.yaml, hash: 'sha256:694165100f8a9348aab241c4452288574ea9c2cdbb9ed99377b99f5258b32b5f'}
+  - {seq: 9, filename: KR6c0004_009-T.yaml, hash: 'sha256:d8c71b981bfd002f901cc1f3a2e2598b434edb380d3b701af9666fbc63549354'}
+  - {seq: 10, filename: KR6c0004_010-T.yaml, hash: 'sha256:fed92bfeb1995d6b4fcbcd74b25f57b108a7cbb1eee3224940204c71a93b1b59'}
+  - {seq: 11, filename: KR6c0004_011-T.yaml, hash: 'sha256:acb8ff8153abb56ff618b614c0790a08af6d58ed9fd7394f4f9290d929e6d001'}
+  - {seq: 12, filename: KR6c0004_012-T.yaml, hash: 'sha256:02ef638d42644c1ae005dffac08f6779a2f64b1b6fb2b7dfb1052bd0f08f047f'}
+  - {seq: 13, filename: KR6c0004_013-T.yaml, hash: 'sha256:735ba2cab84ca66253d8ed7e57f22c72373a85a08f83ed52d45d3c2fc0f40374'}
+  - {seq: 14, filename: KR6c0004_014-T.yaml, hash: 'sha256:5616efe942948f6463ee8717a6a504d33422ced1bf0f1f51b439b0030e57b8a7'}
+  - {seq: 15, filename: KR6c0004_015-T.yaml, hash: 'sha256:89b12463273b18616c20e0e0af39c44685075d5b77b9d63a997799def6d77879'}
+  - {seq: 16, filename: KR6c0004_016-T.yaml, hash: 'sha256:bee8eb8af0e60a11a7f207e182a011e66e40fb5746ddec4cd718df3bf3209779'}
+  - {seq: 17, filename: KR6c0004_017-T.yaml, hash: 'sha256:ab0330a0d2dc131e33b831239d301824e872a22899869a2b65bfbbe0537b4a7c'}
+  - {seq: 18, filename: KR6c0004_018-T.yaml, hash: 'sha256:5790bb2c07cc74c9b90e1fb0bafc39d20200d2fb85f1410da6e198e8bc06b18b'}
+  - {seq: 19, filename: KR6c0004_019-T.yaml, hash: 'sha256:eaa25d7b24c07f0f988a90bb4e14e606534295a6b15e30662209a99b343bc307'}
+  - {seq: 20, filename: KR6c0004_020-T.yaml, hash: 'sha256:70ae88007977a56a2528a8f096a3efd0303f02c115a0ba6e2cf3bc08c7a2e182'}
+  - {seq: 21, filename: KR6c0004_021-T.yaml, hash: 'sha256:ca296975473c05e68d2028b16a14dc07645e95d65b0ed885e2426de433f875f5'}
+  - {seq: 22, filename: KR6c0004_022-T.yaml, hash: 'sha256:0716fdba02de637413eab8a8baafe93add48fd501c70772d8a5f2be26d9e026e'}
+  - {seq: 23, filename: KR6c0004_023-T.yaml, hash: 'sha256:8513e190d53948d3487d12dad10be739c9494317ba305dffa03df536126871d7'}
+  - {seq: 24, filename: KR6c0004_024-T.yaml, hash: 'sha256:daaaafefebccff04600a6be2295c5187c39e4c8308a651bad4c420c4b3f86e23'}
+  - {seq: 25, filename: KR6c0004_025-T.yaml, hash: 'sha256:0cfc70de52a4aa48c5048c5d6d97b896eb2bff88e82d6e5294642ee6b657f65e'}
+  - {seq: 26, filename: KR6c0004_026-T.yaml, hash: 'sha256:b7a5a19860d0eea3fde88056a03dc464805b34ae94b2e04f30328734492cd1c8'}
+  - {seq: 27, filename: KR6c0004_027-T.yaml, hash: 'sha256:5ddcb4cebaa68db0207cf5725c5193098d190ada6ed5b56976f76eeefa07c9c4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0004_000-T.markers.yaml, hash: 'sha256:3b280ce4031cf5c54e1750c21978e4a6db4d45020b21ad9ec1086d3cc4a5f7c1'}
+  - {seq: 1, role: markers, filename: assets/KR6c0004_001-T.markers.yaml, hash: 'sha256:e007c1214106736d60164feb08a180dde5ace4e260b01fb77e0774ecd258b616'}
+  - {seq: 2, role: markers, filename: assets/KR6c0004_002-T.markers.yaml, hash: 'sha256:7c2c9b910f5d6dd0b7af2cef42784fad4fe767f96897d5a131ec5b62c22e2b13'}
+  - {seq: 3, role: markers, filename: assets/KR6c0004_003-T.markers.yaml, hash: 'sha256:987677ac4ebed74f4c568097548426800c80e7c9ee5dd0b09f5bb6c0b1dd3e93'}
+  - {seq: 4, role: markers, filename: assets/KR6c0004_004-T.markers.yaml, hash: 'sha256:72abfc9425ff783c10adff5240bc0c69a68b68354fec9acd44bc1c6009cb2a70'}
+  - {seq: 5, role: markers, filename: assets/KR6c0004_005-T.markers.yaml, hash: 'sha256:3c3d037a86efbe98fb31af61b2e2ca51cede80fa69130fe56678e9bf1ef5b164'}
+  - {seq: 6, role: markers, filename: assets/KR6c0004_006-T.markers.yaml, hash: 'sha256:dfd27d953c3972a9144103af27febb96e7f0efb6e2a06f9b5b6b9315977532bb'}
+  - {seq: 7, role: markers, filename: assets/KR6c0004_007-T.markers.yaml, hash: 'sha256:3a9ba193f523fecbfbc5b073a1a01dc17a045aa0b794f112d8dbdbaf83d50cda'}
+  - {seq: 8, role: markers, filename: assets/KR6c0004_008-T.markers.yaml, hash: 'sha256:7bd7bb778316c09d6c71beb633ccc17259a1e4091702c8a4cf26c5dae762df74'}
+  - {seq: 9, role: markers, filename: assets/KR6c0004_009-T.markers.yaml, hash: 'sha256:3ad30ea869a0bfa435038ab77c0e5e0d4b7efb4a9c77188dae9112bf0d4043b7'}
+  - {seq: 10, role: markers, filename: assets/KR6c0004_010-T.markers.yaml, hash: 'sha256:0615db30e2e9bff24afd7625ea16d4ce4f4f8ca7800ae777a62302cde9f17636'}
+  - {seq: 11, role: markers, filename: assets/KR6c0004_011-T.markers.yaml, hash: 'sha256:5e583a74cd90d36b1c36cd38dd7464a12c2ebe0a003eef1ab23a9169d1edfae7'}
+  - {seq: 12, role: markers, filename: assets/KR6c0004_012-T.markers.yaml, hash: 'sha256:a50251f2a7828f7956504be9170a771fc34c74d90878b66725f48f639e94a3c8'}
+  - {seq: 13, role: markers, filename: assets/KR6c0004_013-T.markers.yaml, hash: 'sha256:201a662fa2101fb60074129254c01c2870f513d5526631e94836461f7f49e817'}
+  - {seq: 14, role: markers, filename: assets/KR6c0004_014-T.markers.yaml, hash: 'sha256:89c685243c919906be561ca52878f865095272d3ab867cb33cca74ff5aa5b38e'}
+  - {seq: 15, role: markers, filename: assets/KR6c0004_015-T.markers.yaml, hash: 'sha256:e7f5d319e74fb1d02e81e0578f17ddfaf821de34b36e46273ff6259e64b5fc6b'}
+  - {seq: 16, role: markers, filename: assets/KR6c0004_016-T.markers.yaml, hash: 'sha256:6eab5f74ab2f949a152db69e7ca3edf2b0faf722859ce7e4a1dc655bb6535463'}
+  - {seq: 17, role: markers, filename: assets/KR6c0004_017-T.markers.yaml, hash: 'sha256:78f02c05dee9c8d32561a636849fcd61126448811256eb441e0190c020efede9'}
+  - {seq: 18, role: markers, filename: assets/KR6c0004_018-T.markers.yaml, hash: 'sha256:1ce76b8a318bfafb28ecf51393b8ec8a6cf9de64d450a468755de14a650d8e40'}
+  - {seq: 19, role: markers, filename: assets/KR6c0004_019-T.markers.yaml, hash: 'sha256:f45037fc8af8e9e2b75e43164df3f6328932e651728f2f178f6ba22be493c414'}
+  - {seq: 20, role: markers, filename: assets/KR6c0004_020-T.markers.yaml, hash: 'sha256:c086ff283cf1ede79440e82a89631c57ad01087170cd35b3d066dcaaefee1306'}
+  - {seq: 21, role: markers, filename: assets/KR6c0004_021-T.markers.yaml, hash: 'sha256:80e8d563e80e324c42a6bf554dfcd0cf60e89064ab203491620c5d7155745621'}
+  - {seq: 22, role: markers, filename: assets/KR6c0004_022-T.markers.yaml, hash: 'sha256:c05f9a16b936b772aae867f4d90a06b201ddc3832401d9011ce91e11f7c5c195'}
+  - {seq: 23, role: markers, filename: assets/KR6c0004_023-T.markers.yaml, hash: 'sha256:f9eb29bc27c480d8df45be897c329dcaa0b51fafbfffc31e9cff3ab8cbc55f6c'}
+  - {seq: 24, role: markers, filename: assets/KR6c0004_024-T.markers.yaml, hash: 'sha256:14cdc87559cdbd59557d07d1a4e6e3a106a919dafb078a13bcfb3b24fd507e48'}
+  - {seq: 25, role: markers, filename: assets/KR6c0004_025-T.markers.yaml, hash: 'sha256:3dbf3c16eed3b33fd958f29c13961e592456ed95ff783c4c6f5a8b502e8af51e'}
+  - {seq: 26, role: markers, filename: assets/KR6c0004_026-T.markers.yaml, hash: 'sha256:8a5014df2fff3609cbaa979a5f8dda9d6e49e398fe21bd035c490d98bea64fc4'}
+  - {seq: 27, role: markers, filename: assets/KR6c0004_027-T.markers.yaml, hash: 'sha256:11f4d739644f793237e75b5622b47b89f4106e8efc7fcd395475272c4aacc118'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0004_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11227
+  label: 摩訶般若波羅蜜經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0004_T_001-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0004_T_001-mulu-2
+    span:
+    - body
+    - 5701
+    - 5701
+  label: 2 奉鉢品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0004_T_001-mulu-3
+    span:
+    - body
+    - 6456
+    - 6456
+  label: 3 習應品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0004_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 10562
+  label: 摩訶般若波羅蜜經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0004_T_002-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 4 往生品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0004_T_002-mulu-2
+    span:
+    - body
+    - 6219
+    - 6219
+  label: 5 歎度品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0004_T_002-mulu-3
+    span:
+    - body
+    - 6919
+    - 6919
+  label: 6 舌相品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0004_T_002-mulu-4
+    span:
+    - body
+    - 7416
+    - 7416
+  label: 7 三假品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0004_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9106
+  label: 摩訶般若波羅蜜經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0004_T_003-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 8 勸學品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0004_T_003-mulu-2
+    span:
+    - body
+    - 1874
+    - 1874
+  label: 9 集散品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0004_T_003-mulu-3
+    span:
+    - body
+    - 5784
+    - 5784
+  label: 10 相行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0004_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 11433
+  label: 摩訶般若波羅蜜經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0004_T_004-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 11 幻學品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0004_T_004-mulu-2
+    span:
+    - body
+    - 3188
+    - 3188
+  label: 12 句義品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0004_T_004-mulu-3
+    span:
+    - body
+    - 5501
+    - 5501
+  label: 13 金剛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0004_T_004-mulu-4
+    span:
+    - body
+    - 6556
+    - 6556
+  label: 14 樂說品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0004_T_004-mulu-5
+    span:
+    - body
+    - 7462
+    - 7462
+  label: 15 辯才品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0004_T_004-mulu-6
+    span:
+    - body
+    - 10719
+    - 10719
+  label: 16 乘乘品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0004_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 12380
+  label: 摩訶般若波羅蜜經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0004_T_005-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 17 莊嚴品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0004_T_005-mulu-2
+    span:
+    - body
+    - 3086
+    - 3086
+  label: 18 問乘品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0004_T_005-mulu-3
+    span:
+    - body
+    - 7995
+    - 7995
+  label: 19 廣乘品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0004_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 13718
+  label: 摩訶般若波羅蜜經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0004_T_006-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 20 發趣品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0004_T_006-mulu-2
+    span:
+    - body
+    - 4368
+    - 4368
+  label: 21 出到品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0004_T_006-mulu-3
+    span:
+    - body
+    - 6225
+    - 6225
+  label: 22 勝出品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0004_T_006-mulu-4
+    span:
+    - body
+    - 8346
+    - 8346
+  label: 23 等空品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6c0004_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 13191
+  label: 摩訶般若波羅蜜經卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6c0004_T_007-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 24 會宗品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6c0004_T_007-mulu-2
+    span:
+    - body
+    - 703
+    - 703
+  label: 25 十無品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6c0004_T_007-mulu-3
+    span:
+    - body
+    - 5360
+    - 5360
+  label: 26 無生品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6c0004_T_007-mulu-4
+    span:
+    - body
+    - 9371
+    - 9371
+  label: 27 問住品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0004_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 9729
+  label: 摩訶般若波羅蜜經卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0004_T_008-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 28 幻聽品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0004_T_008-mulu-2
+    span:
+    - body
+    - 1202
+    - 1202
+  label: 29 散花品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0004_T_008-mulu-3
+    span:
+    - body
+    - 4765
+    - 4765
+  label: 30 三歎品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0004_T_008-mulu-4
+    span:
+    - body
+    - 6500
+    - 6500
+  label: 31 滅諍品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6c0004_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 9936
+  label: 摩訶般若波羅蜜經卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6c0004_T_009-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 32 大明品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6c0004_T_009-mulu-2
+    span:
+    - body
+    - 3774
+    - 3774
+  label: 33 述成品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6c0004_T_009-mulu-3
+    span:
+    - body
+    - 4242
+    - 4242
+  label: 34 勸持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6c0004_T_009-mulu-4
+    span:
+    - body
+    - 5666
+    - 5666
+  label: 35 遣異品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6c0004_T_009-mulu-5
+    span:
+    - body
+    - 6811
+    - 6811
+  label: 36 尊導品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6c0004_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 9958
+  label: 摩訶般若波羅蜜經卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6c0004_T_010-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 37 法稱品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6c0004_T_010-mulu-2
+    span:
+    - body
+    - 4813
+    - 4813
+  label: 38 法施品
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6c0004_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 12667
+  label: 摩訶般若波羅蜜經卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6c0004_T_011-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 39 隨喜品
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6c0004_T_011-mulu-2
+    span:
+    - body
+    - 6545
+    - 6545
+  label: 40 照明品
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6c0004_T_011-mulu-3
+    span:
+    - body
+    - 9326
+    - 9326
+  label: 41 信毀品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6c0004_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 9157
+  label: 摩訶般若波羅蜜經卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6c0004_T_012-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 42 歎淨品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6c0004_T_012-mulu-2
+    span:
+    - body
+    - 2450
+    - 2450
+  label: 43 無作品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6c0004_T_012-mulu-3
+    span:
+    - body
+    - 7154
+    - 7154
+  label: 44 遍歎品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6c0004_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 9899
+  label: 摩訶般若波羅蜜經卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6c0004_T_013-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 45 聞持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6c0004_T_013-mulu-2
+    span:
+    - body
+    - 7185
+    - 7185
+  label: 46 魔事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6c0004_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 10551
+  label: 摩訶般若波羅蜜經卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6c0004_T_014-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 47 兩過品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6c0004_T_014-mulu-2
+    span:
+    - body
+    - 3832
+    - 3832
+  label: 48 佛母品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6c0004_T_014-mulu-3
+    span:
+    - body
+    - 6966
+    - 6966
+  label: 49 問相品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6c0004_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 9384
+  label: 摩訶般若波羅蜜經卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6c0004_T_015-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 50 成辦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6c0004_T_015-mulu-2
+    span:
+    - body
+    - 2365
+    - 2365
+  label: 51 譬喻品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6c0004_T_015-mulu-3
+    span:
+    - body
+    - 4679
+    - 4679
+  label: 52 知識品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6c0004_T_015-mulu-4
+    span:
+    - body
+    - 8303
+    - 8303
+  label: 53 趣智品
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6c0004_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 9119
+  label: 摩訶般若波羅蜜經卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6c0004_T_016-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 54 大如品
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6c0004_T_016-mulu-2
+    span:
+    - body
+    - 5905
+    - 5905
+  label: 55 不退品
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6c0004_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 11063
+  label: 摩訶般若波羅蜜經卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6c0004_T_017-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 56 堅固品
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6c0004_T_017-mulu-2
+    span:
+    - body
+    - 3247
+    - 3247
+  label: 57 深奧品
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6c0004_T_017-mulu-3
+    span:
+    - body
+    - 7638
+    - 7638
+  label: 58 夢行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6c0004_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 8712
+  label: 摩訶般若波羅蜜經卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6c0004_T_018-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 59 河天品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6c0004_T_018-mulu-2
+    span:
+    - body
+    - 718
+    - 718
+  label: 60 不證品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6c0004_T_018-mulu-3
+    span:
+    - body
+    - 3060
+    - 3060
+  label: 61 夢誓品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6c0004_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 8677
+  label: 摩訶般若波羅蜜經卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6c0004_T_019-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 62 魔愁品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6c0004_T_019-mulu-2
+    span:
+    - body
+    - 1744
+    - 1744
+  label: 63 等學品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6c0004_T_019-mulu-3
+    span:
+    - body
+    - 3763
+    - 3763
+  label: 64 淨願品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6c0004_T_019-mulu-4
+    span:
+    - body
+    - 6442
+    - 6442
+  label: 65 度空品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6c0004_T_020-juan-start
+    span:
+    - body
+    - 0
+    - 9109
+  label: 摩訶般若波羅蜜經卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6c0004_T_020-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 66 累教品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6c0004_T_020-mulu-2
+    span:
+    - body
+    - 3122
+    - 3122
+  label: 67 無盡品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6c0004_T_020-mulu-3
+    span:
+    - body
+    - 4474
+    - 4474
+  label: 68 攝五品
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6c0004_T_021-juan-start
+    span:
+    - body
+    - 0
+    - 11476
+  label: 摩訶般若波羅蜜經卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6c0004_T_021-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 69 方便品
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6c0004_T_021-mulu-2
+    span:
+    - body
+    - 6073
+    - 6073
+  label: 70 三慧品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6c0004_T_022-juan-start
+    span:
+    - body
+    - 0
+    - 9391
+  label: 摩訶般若波羅蜜經卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6c0004_T_022-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 71 道樹品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6c0004_T_022-mulu-2
+    span:
+    - body
+    - 2580
+    - 2580
+  label: 72 道行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6c0004_T_022-mulu-3
+    span:
+    - body
+    - 4003
+    - 4003
+  label: 73 三善品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6c0004_T_022-mulu-4
+    span:
+    - body
+    - 4906
+    - 4906
+  label: 74 遍學品
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6c0004_T_023-juan-start
+    span:
+    - body
+    - 0
+    - 12097
+  label: 摩訶般若波羅蜜經卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6c0004_T_023-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 75 三次品
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6c0004_T_023-mulu-2
+    span:
+    - body
+    - 3697
+    - 3697
+  label: 76 一念品
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6c0004_T_023-mulu-3
+    span:
+    - body
+    - 8724
+    - 8724
+  label: 77 六喻品
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6c0004_T_024-juan-start
+    span:
+    - body
+    - 0
+    - 11845
+  label: 摩訶般若波羅蜜經卷第二十四
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6c0004_T_024-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 78 四攝品
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6c0004_T_024-mulu-2
+    span:
+    - body
+    - 7939
+    - 7939
+  label: 79 善達品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6c0004_T_025-juan-start
+    span:
+    - body
+    - 0
+    - 9079
+  label: 摩訶般若波羅蜜經卷第二十五
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6c0004_T_025-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 80 實際品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6c0004_T_025-mulu-2
+    span:
+    - body
+    - 4852
+    - 4852
+  label: 81 具足品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6c0004_T_026-juan-start
+    span:
+    - body
+    - 0
+    - 12130
+  label: 摩訶般若波羅蜜經卷第二十六
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6c0004_T_026-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 82 淨土品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6c0004_T_026-mulu-2
+    span:
+    - body
+    - 2878
+    - 2878
+  label: 83 畢定品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6c0004_T_026-mulu-3
+    span:
+    - body
+    - 5679
+    - 5679
+  label: 84 差別品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6c0004_T_026-mulu-4
+    span:
+    - body
+    - 7081
+    - 7081
+  label: 85 七譬品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6c0004_T_026-mulu-5
+    span:
+    - body
+    - 8793
+    - 8793
+  label: 86 平等品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6c0004_T_026-mulu-6
+    span:
+    - body
+    - 11363
+    - 11363
+  label: 87 如化品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6c0004_T_027-juan-start
+    span:
+    - body
+    - 0
+    - 10950
+  label: 摩訶般若波羅蜜經卷第二十七
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6c0004_T_027-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 88 常啼品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6c0004_T_027-mulu-2
+    span:
+    - body
+    - 7389
+    - 7389
+  label: 89 法尚品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6c0004_T_027-mulu-3
+    span:
+    - body
+    - 10608
+    - 10608
+  label: 90 囑累品
+  type: mulu
+  level: 1
+hash: sha256:9ddf5326ed06e70a2aa5a90d21056d6fa10a31666f7368eea1aaafa3328c99d4

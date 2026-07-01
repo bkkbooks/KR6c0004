@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0004/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 摩訶般若波羅蜜經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0223.xml
+    old_id: T08n0223
+hash: sha256:49d6cac521e7f05962f3885f34758287f2cb26ed35e37193124efc40da0748b0
